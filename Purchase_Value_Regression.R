@@ -1,7 +1,7 @@
 # =============================================================================
 # DAMO-520 MARKETING ANALYTICS
 # Regression Analysis of Customer Purchase Behaviour
-# Author: Israel Obokohwo (NF1041893)
+# Author: Israel Obokohwo
 # Dataset: marketing_analytics_dataset_5000 (n = 5000, 15 variables)
 # =============================================================================
 
